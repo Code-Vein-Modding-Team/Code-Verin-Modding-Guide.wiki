@@ -1,0 +1,1 @@
+If you want to contribute or need support join the [Code Vein Modding Discord](https://discord.gg/VvfvWn9)
