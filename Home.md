@@ -1,22 +1,22 @@
-# Code Vein - Modding Guide
+# Code Vein 2 - Modding Guide
 
-![Code Vein Banner](https://github.com/user-attachments/assets/8ebcd8eb-75ea-4977-b9b6-df7dcce0d171)
+![Code Vein 2 Banner](https://github.com/user-attachments/assets/8ebcd8eb-75ea-4977-b9b6-df7dcce0d171)
 
 ## Welcome to the Modding Community
 
-Welcome to the **Code Vein Modding Guide** - your comprehensive resource for modding this extraordinary action RPG. This wiki is maintained by the dedicated **Code Vein Modding Team**, a community of passionate developers and modders working together to unlock the game's full potential.
+Welcome to the **Code Vein 2 Modding Guide** - your comprehensive resource for modding this extraordinary action RPG. This wiki is maintained by the dedicated **Code Vein 2 Modding Team**, a community of passionate developers and modders working together to unlock the game's full potential.
 
 ---
 
 ## Our Mission
 
-We are building the most comprehensive modding resource for Code Vein, ensuring that every aspiring modder - from beginner to expert - can find the guidance they need. Our goal is to make modding accessible, well-documented, and enjoyable for the entire community.
+We are building the most comprehensive modding resource for Code Vein 2, ensuring that every aspiring modder - from beginner to expert - can find the guidance they need. Our goal is to make modding accessible, well-documented, and enjoyable for the entire community.
 
 ---
 
 ## What You'll Find Here
 
-This wiki covers everything you need to know about modding Code Vein:
+This wiki covers everything you need to know about modding Code Vein 2:
 
 - **Setup Guides** - Complete installation and configuration instructions
 - **Asset Creation** - 3D modeling, texturing, and animation workflows  
@@ -70,8 +70,8 @@ Ready to begin your modding journey? Start with our essential guides:
 
 Join our thriving modding community and connect with fellow creators, get help with your projects, and stay informed about the latest developments.
 
-**Official Code Vein Modding Server**: [Join our Discord](https://discord.gg/VvfvWn9)
+**Official Code Vein 2 Modding Server**: [Join our Discord](https://discord.gg/VvfvWn9)
 
 ---
 
-*From the Code Vein Modding Team*
+*From the Code Vein 2 Modding Team*
